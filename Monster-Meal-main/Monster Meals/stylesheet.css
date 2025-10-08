@@ -1,0 +1,173 @@
+html{
+    font-size: 12px;
+    line-height: 1.5;
+    background-color: white;
+}
+
+@font-face {
+    font-family:'Vogue';
+    src: url(fonts/Vogue.ttf);
+    font-weight: normal;
+}
+
+@font-face {
+    font-family:'AveriaSerif';
+    src: url(fonts/AveriaSerif-Regular.ttf);
+    font-weight: normal;
+}
+
+@font-face {
+    font-family:'AveriaSerif-bold';
+    src: url(fonts/AveriaSerif-Bold.ttf);
+    font-weight: bold;
+}
+
+@font-face {
+    font-family:'AveriaSerif-light';
+    src: url(fonts/AveriaSerif-Light.ttf);
+    font-weight:lighter;
+}
+
+
+@font-face {
+    font-family:'Postamt';
+    src: url(fonts/Postamt.ttf);
+    font-weight: normal;
+}
+
+#newfont{
+    font-family: 'Vogue';
+}
+
+#newfont{
+    font-family: 'AveriaSerif';
+}
+
+#newfont{
+    font-family: 'Postamt';
+}
+
+
+#big-div{
+    background-color: rgb(84, 33, 39);
+    width: 918px;
+    height: 1186px;
+    margin:auto;
+    margin-top: 5%;
+    margin-bottom: 5%;
+
+
+}
+
+
+
+#flex-container2{
+display: flex;
+    justify-content:space-between;
+flex-direction: column;
+
+
+}
+
+.outer-div{
+    width: calc(424px - 5lh);
+    padding: 1lh;
+    margin: 1lh;
+float:left;
+
+}
+
+.categories{
+        color: white;
+    font-family: Postamt;
+    font-size: 2.5rem;
+}
+
+.inner-div{
+    padding-bottom: .5lh;
+    padding-top: .5lh;
+}
+
+.food-price{
+    display:flex;
+    justify-content: space-between;
+}
+
+#header{
+    color: white;
+    font-family: Vogue;
+    font-size: 6rem;
+    text-align: center;
+margin-top: .5lh;
+    margin-bottom: 0px;
+}
+
+.food{
+    color: white;
+    font-family: AveriaSerif;
+    font-weight: normal;
+    font-size: 1.5rem;
+}
+
+.price{
+    color: white;
+    font-family: AveriaSerif;
+    font-weight: normal;
+    font-size: 1.5rem;
+
+}
+
+.food-description{
+    font-size: 1rem;
+    color: rgb(153, 108, 108);
+    font-family: AveriaSerif;
+    font-weight: lighter;
+}
+
+
+.right{
+float: right;
+}
+
+.left{
+    float:left;
+}
+
+
+
+.image-style{
+    width: calc(424px - 6lh);
+    height: calc(348px - 6lh);
+float: left;
+padding: 1lh;
+margin-right: 1lh;
+margin-top: 1.5lh;
+margin-bottom: lh;
+border: 1lh;
+background-color: rgb(56, 0, 23);
+}
+
+.image-style-left{
+    margin-right: 0px;
+    margin-left: 1lh;
+}
+
+.image-border{
+height: 100%;
+    width: 60px;
+    display: flex;
+    float: left;
+}
+
+.image-border2{
+height: 100%;
+    width: 60px;
+    display: flex;
+    float: right;
+}
+
+
+.flex-container{
+    display: flex;
+    justify-content: space-between;
+}
